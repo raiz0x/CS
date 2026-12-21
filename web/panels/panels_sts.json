@@ -20,6 +20,7 @@
 						"mxp": "15:16:33 | 23/07/2022"
 					}
 				],
+				
 				"updated_version":
 				[
 					{
@@ -36,6 +37,7 @@
 						"mxp": "15:16:33 | 01/09/2020"
 					}
 				],
+				
 				"critic_update":
 				[
 					{
@@ -44,12 +46,13 @@
 						"mxp": 1
 					}
 				],
+				
 				"last_official_edit":
 				[
 					{
 						"pv1": "15:16:33 | 01/09/2020",
 						
-						"mxp": "12:46:33 | 01/06/2024"
+						"mxp": "12:46:33 | 10/12/2026"
 					}
 				],
 				"last_official_edit_critic":
@@ -60,6 +63,7 @@
 						"mxp": 1
 					}
 				],
+				
 				"next_update":
 				[
 					{
@@ -76,6 +80,7 @@
 						"mxp": "unreveleated"
 					}
 				],
+				
 				"version_stage":
 				[
 					{
@@ -94,6 +99,7 @@
 				]
 			}
 		],
+		
 		"license":
 		[
 			{
