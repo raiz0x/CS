@@ -1,12 +1,30 @@
 {
   "mix-panel":
   {
-    "total_updates": 4,
+    "total_updates": 5,
 
-    "last_date_time_update": "27/03/2023 | 23:15",
+    "last_date_time_update": "10/12/2026 | 12:46",
 
     "updates":
     [
+      {
+        "num": 5,
+        
+        "uk-badge-bg-color": "#1e87f0",
+        
+        "icon_code": "check",
+        
+        "date_time": "10/12/2026 | 12:46",
+        "date_time_short": "12 December 2026 | 12:46",
+        
+        "left_label_type": "success",
+        "left_label_style": "color: #fff;",
+        "left_label_text": "Rework",
+        
+        "update_type": "primary",
+        "update_info": "Completed"
+      },
+      
       {
         "num": 4,
         
